@@ -1,5 +1,5 @@
 /* Kabir Prajapati — sideways portfolio. Ink-blue night, marigold and vermilion, Bhaktapur arch. */
-:root{--bg:#0B0F1A;--card:#131A2B;--line:rgba(241,236,226,.13);--paper:#F1ECE2;--gold:#FFB627;--red:#FF5A36;--mute:#8C93A8;
+:root{--bg:#0B0F1A;--card:#131A2B;--line:rgba(241,236,226,.13);--paper:#F1ECE2;--gold:#FFB627;--red:#FF5A36;--mute:#8C93A8;--lime:#B4FF0F;
 --f:"Bricolage Grotesque",system-ui,sans-serif;--s:"Instrument Serif",Georgia,serif;--e:cubic-bezier(.22,1,.36,1)}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--paper);font:400 1rem/1.6 var(--f);-webkit-font-smoothing:antialiased}
@@ -109,6 +109,19 @@ h2{font:800 clamp(2.6rem,5.2vw,5rem)/1 var(--f);letter-spacing:-.04em}
 .a3{background:linear-gradient(150deg,#0f2447,#2f6bd1)}
 .a4{background:linear-gradient(150deg,#3a2a12,#d99a1c)}
 .a5{background:linear-gradient(150deg,#1d1b34,#a23b6c)}
+
+/* GetzyBook card: black and lime, taken from the brand logo */
+.a6{background:linear-gradient(150deg,#050604,#10160a 55%,#243a08)}
+.a6::after{border-color:rgba(180,255,15,.3);box-shadow:0 0 0 24px rgba(180,255,15,.06),0 0 0 48px rgba(180,255,15,.03)}
+.a6 .lime{color:var(--lime)}
+.gzlogo{position:absolute;top:18px;right:18px;width:52px;height:52px;border-radius:14px;overflow:hidden;background:#000;border:1px solid rgba(180,255,15,.4);display:grid;place-items:center;font:800 1.6rem var(--f);color:var(--lime)}
+.gzlogo img{width:100%;height:100%;object-fit:cover;display:block}
+.gzrow{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.gzrow i{font-style:normal;font-size:.7rem;padding:4px 10px;border:1px solid rgba(180,255,15,.4);border-radius:20px;color:var(--lime)}
+.gzpill{padding:7px 16px;border-radius:30px;background:var(--lime);color:#10120E;font-weight:800;font-size:.78rem;margin-right:4px;transition:transform .6s var(--e)}
+.gzpill::after{content:" →"}
+.card:hover .gzpill{transform:translateX(6px)}
+
 .langs,.doc{display:flex;flex-wrap:wrap;gap:6px}
 .langs i,.doc i{font-style:normal;font-size:.7rem;padding:4px 10px;border:1px solid rgba(255,255,255,.35);border-radius:20px}
 .phone{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#EAF3EF;color:#183b36;border-radius:12px;font-weight:600;font-size:.82rem;width:fit-content;transform:rotate(-4deg);transition:transform .6s var(--e)}
